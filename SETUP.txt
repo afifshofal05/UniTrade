@@ -1,0 +1,11 @@
+NEW INSTALLATION:
+Start Apache and MySQL in XAMPP.
+Copy UniTrade into C:/xampp/htdocs.
+Create the UniTrade database in phpMyAdmin and import unitrade.sql.
+Open http://localhost/UniTrade/ and register an account.
+Upload JPG or PNG images up to 5 MB (PHP upload limits may need adjustment).
+
+EXISTING INSTALLATION:
+Back up your existing database and uploads before replacing files.
+Do not import the clean schema over an existing database.
+Academic localhost only: direct SQL and plain-text passwords are not production safe.

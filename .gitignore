@@ -1,0 +1,17 @@
+# Runtime uploads
+/uploads/*
+!/uploads/.gitkeep
+
+# Local secrets and database backups
+.env
+.env.*
+*.sql.bak
+*.sql.gz
+/backups/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

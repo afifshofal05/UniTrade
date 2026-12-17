@@ -20,7 +20,7 @@ UniTrade is a student-to-student marketplace developed as an academic Web Techno
 | HTML & CSS | Interface and styling |
 | JavaScript & AJAX (XMLHttpRequest) | Live marketplace search |
 | PHP & MySQLi | Server-side logic and database access |
-| MySQL / MariaDB | Persistent data storage |
+| MySQL | Persistent data storage |
 | MVC | Separation of models, views and controllers |
 | XAMPP & phpMyAdmin | Local development and database setup |
 

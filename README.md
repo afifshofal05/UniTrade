@@ -1,6 +1,6 @@
 # UniTrade — Student Marketplace
 
-UniTrade is a student-to-student marketplace developed as an academic Web Technology project at American International University–Bangladesh (AIUB). Students can sell, rent or exchange campus items through a database-driven website with a dark, electric-blue interface.
+UniTrade is a web-based marketplace developed as part of the Web Technologies course at American International University–Bangladesh (AIUB). It provides a platform for students to buy, sell, rent, and exchange academic and campus-related items through a user-friendly, database-driven system.
 
 ## Features
 
@@ -36,7 +36,7 @@ UniTrade/
 ├── uploads/         # Runtime listing images
 ├── index.php        # Entry point
 ├── style.css        # Website styling
-├── unitrade.sql     # Clean database schema
+├── unitrade.sql     # Database schema
 ├── SETUP.txt        # Installation notes
 ├── README.md
 ├── LICENSE
@@ -71,7 +71,7 @@ This project is intended for academic demonstrations on localhost. The existing 
 
 ## Author
 
-**Afif Ahmad Shofal** — Web Technology academic project contributor.
+**Afif Ahmad Shofal**
 
 ## License
 

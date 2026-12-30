@@ -15,14 +15,14 @@ UniTrade is a web-based marketplace developed as part of the Web Technologies co
 
 ## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| HTML & CSS | Interface and styling |
-| JavaScript & AJAX (XMLHttpRequest) | Live marketplace search |
-| PHP & MySQLi | Server-side logic and database access |
-| MySQL | Persistent data storage |
-| MVC | Separation of models, views and controllers |
-| XAMPP & phpMyAdmin | Local development and database setup |
+| Technology                         | Purpose                                     |
+| ---------------------------------- | ------------------------------------------- |
+| HTML & CSS                         | Interface and styling                       |
+| JavaScript & AJAX (XMLHttpRequest) | Live marketplace search                     |
+| PHP & MySQLi                       | Server-side logic and database access       |
+| MySQL                              | Persistent data storage                     |
+| MVC                                | Separation of models, views and controllers |
+| XAMPP & phpMyAdmin                 | Local development and database setup        |
 
 ## Project Structure
 
@@ -45,13 +45,13 @@ UniTrade/
 
 ## Database
 
-| Table | Purpose |
-|---|---|
-| users | Account information |
-| products | Marketplace listings |
-| cart | Items added to cart |
-| wishlist | Saved products |
-| orders | Buyer and seller order records |
+| Table    | Purpose                        |
+| -------- | ------------------------------ |
+| users    | Account information            |
+| products | Marketplace listings           |
+| cart     | Items added to cart            |
+| wishlist | Saved products                 |
+| orders   | Buyer and seller order records |
 
 ## How to Run
 
@@ -75,4 +75,6 @@ This project is intended for academic demonstrations on localhost. The existing 
 
 ## License
 
-MIT License — see [LICENSE](LICENSE). Third-party assets are subject to their respective rights.
+MIT License. See [LICENSE](LICENSE) for details. Third-party assets are subject to their respective rights.
+
+Copyright © 2026 Afif Ahmad Shofal.
